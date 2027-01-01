@@ -16,5 +16,5 @@ llama-index-core==0.14.23
 llama-index-llms-openai==0.7.9
 mistralai==2.6.0
 crewai==1.15.2
-google-adk==2.4.0
+google-adk==2.5.0
 claude-agent-sdk==0.2.116
